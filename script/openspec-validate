@@ -1,0 +1,7 @@
+#!/bin/sh
+set -e
+# Disable any potential interactive features
+export CI=true
+export OPENSPEC_NO_INTERACTIVE=1
+# Close stdin and exec
+exec openspec validate --specs --strict --no-interactive 0<&-
