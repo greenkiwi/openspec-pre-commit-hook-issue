@@ -6,6 +6,14 @@ repos:
         language: system
         entry: openspec
         args:
+          - "--version"
+        pass_filenames: false
+        files: ^openspec/specs/
+      - id: openspec-view
+        name: View OpenSpec
+        language: system
+        entry: openspec
+        args:
           - "view"
         pass_filenames: false
         files: ^openspec/specs/
